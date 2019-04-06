@@ -1,1 +1,10 @@
-Welcome to the visual-drop wiki!
+**This wiki is under construction**
+
+Welcome to the visual-drop wiki, where you will find the documentation for the editor and each of the nodes.
+
+### Tutorials
+You can find tutorials here:
+TODO: link
+
+### Documentation
+TODO: Link
